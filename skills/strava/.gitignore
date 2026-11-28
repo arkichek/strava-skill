@@ -1,0 +1,6 @@
+/.venv/
+/.strava/
+/scripts/strava_config.json
+__pycache__/
+*.py[cod]
+.DS_Store

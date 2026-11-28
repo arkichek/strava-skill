@@ -1,0 +1,6 @@
+interface:
+  display_name: "Strava"
+  short_description: "Retrieve activities and athlete data from Strava"
+  default_prompt: "Use $strava to list my recent activities and retrieve details for my latest run."
+policy:
+  allow_implicit_invocation: true

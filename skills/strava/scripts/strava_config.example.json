@@ -1,0 +1,8 @@
+{
+  "client_id": "YOUR_CLIENT_ID",
+  "client_secret": "YOUR_CLIENT_SECRET",
+  "authorization_url": "https://www.strava.com/oauth/authorize",
+  "token_url": "https://www.strava.com/api/v3/oauth/token",
+  "redirect_uri": "http://127.0.0.1:8765/callback",
+  "scopes": ["read", "read_all", "activity:read", "profile:read_all", "activity:read_all"]
+}
